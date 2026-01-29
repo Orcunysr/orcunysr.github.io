@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Orçun Yaşar — LLM, Machine Learning ve Java Developer Portfolio">
+  <title>Orçun Yaşar | LLM · ML · Java</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <a href="#hero" class="nav-logo">&lt;/&gt;</a>
+    <ul class="nav-links">
+      <li><a href="#about">Hakkımda</a></li>
+      <li><a href="#skills">Yetenekler</a></li>
+      <li><a href="#projects">Projeler</a></li>
+      <li><a href="#contact">İletişim</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Menü" type="button">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main>
+    <section id="hero" class="hero">
+      <p class="hero-badge">LLM · Machine Learning · Java</p>
+      <h1 class="hero-title">Merhaba,<br><span class="hero-name">Orçun Yaşar</span></h1>
+      <p class="hero-desc">Yapay zeka asistanları ve otomasyon sistemleri geliştiriyorum. Makine öğrenmesi ve akıllı araçlara tutkuluyum.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">Projelere Git</a>
+        <a href="#contact" class="btn btn-outline">İletişim</a>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <h2 class="section-title">Hakkımda</h2>
+      <div class="about-content">
+        <p>Yapay zeka asistanları ve otomasyon sistemleri üzerine çalışıyorum. LLM, makine öğrenmesi ve Java ile ölçeklenebilir uygulamalar geliştiriyorum.</p>
+        <p>Kaggle’da veri bilimi projeleri, GitHub’da açık kaynak katkıları. İletişim ve iş birlikleri için aşağıdaki kanallardan ulaşabilirsiniz.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <h2 class="section-title">Yetenekler</h2>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <span class="skill-icon">🤖</span>
+          <h3>LLM & AI</h3>
+          <p>Prompt engineering, RAG, fine-tuning, LangChain, OpenAI / open-source modeller</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-icon">📊</span>
+          <h3>Machine Learning</h3>
+          <p>Python, TensorFlow/PyTorch, scikit-learn, veri analizi, model deployment</p>
+        </article>
+        <article class="skill-card">
+          <span class="skill-icon">☕</span>
+          <h3>Java</h3>
+          <p>Spring Boot, microservices, REST API, veritabanı, temiz kod</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <h2 class="section-title">Projeler</h2>
+      <p class="section-sub">Açık kaynak ve kişisel projeler.</p>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-header">
+            <h3>AskMyPDF</h3>
+            <span class="project-tag">LLM</span>
+          </div>
+          <p>PDF dosyalarıyla RAG tabanlı soru-cevap ve yapay zeka asistanı. Python, LLM entegrasyonu.</p>
+          <div class="project-links">
+            <a href="https://github.com/Orcunysr/AskMyPDF" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-header">
+            <h3>Customer Churn Prediction</h3>
+            <span class="project-tag">ML</span>
+          </div>
+          <p>Müşteri kaybı tahmini için makine öğrenmesi projesi. Veri analizi ve modelleme.</p>
+          <div class="project-links">
+            <a href="https://github.com/leykuph/CustomerChurnPrediction" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-header">
+            <h3>Diğer projeler</h3>
+            <span class="project-tag">Java</span>
+          </div>
+          <p>Backend, otomasyon ve daha fazlası. Tüm repolar GitHub profilimde.</p>
+          <div class="project-links">
+            <a href="https://github.com/Orcunysr?tab=repositories" target="_blank" rel="noopener">Tüm Repolar</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2 class="section-title">İletişim</h2>
+      <p class="contact-text">Birlikte çalışmak veya projeler hakkında konuşmak için yazın.</p>
+      <div class="contact-links">
+        <a href="https://github.com/Orcunysr" target="_blank" rel="noopener" class="contact-link">GitHub</a>
+        <a href="https://www.linkedin.com/in/orcun-yasar/" target="_blank" rel="noopener" class="contact-link">LinkedIn</a>
+        <a href="https://www.kaggle.com/orcunysr" target="_blank" rel="noopener" class="contact-link">Kaggle</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> · LLM · ML · Java Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
